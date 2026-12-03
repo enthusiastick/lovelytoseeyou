@@ -36,7 +36,7 @@ Icon | Character | Text
 Icon | Character | Text
 --- | --- | ---
 ![Godfather](https://wiki.bloodontheclocktower.com/images/d/d0/Icon_godfather.png) | **Godfather** | You start knowing which Outsiders are in play. If 1 died today, choose a player tonight: they die. [-1 or +1 Outsider]
-![Widow](https://wiki.bloodontheclocktower.com/images/9/99/Icon_widow.png) | **Widow** | On your 1st night, look at the Grimoire & choose a player: they are poisoned. 1 good player knows a Widow is in play."
+![Widow](https://wiki.bloodontheclocktower.com/images/9/99/Icon_widow.png) | **Widow** | On your 1st night, look at the Grimoire & choose a player: they are poisoned. 1 good player knows a Widow is in play.
 ![Marionette](https://wiki.bloodontheclocktower.com/images/c/cf/Icon_marionette.png) | **Marionette** | You think you are a good character, but you are not. The Demon knows who you are. [You neighbor the Demon]
 ![ScarletWoman](https://wiki.bloodontheclocktower.com/images/1/13/Icon_scarletwoman.png) | **Scarlet Woman** | If there are 5 or more players alive & the Demon dies, you become the Demon. (Travellers don't count.)
 
